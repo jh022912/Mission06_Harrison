@@ -2,19 +2,27 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">The Joel Hilton Film Collection</h1>
-    <img src="~/img/JoelHilton.jpg" height = "350"/>
-    
+<div class="text-center py-4">
+    <h1 class="display-4 fw-bold">The Joel Hilton Film Collection</h1>
+    <p class="lead text-muted">A curated collection of Joel's favorite films</p>
 </div>
-<br />
 
-<div>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <img src="~/img/JoelHilton.jpg" class="card-img-top" alt="Joel Hilton"/>
+        </div>
+    </div>
+</div>
 
-
-    <a asp-controller="Home" asp-action="GetToKnowJoel">Get to know Joel </a>
-    <br/>
-    <a asp-controller="Home" asp-action="AddMovie">Add a New Movie! </a>
-
-
+<div class="text-center mt-4">
+    <a asp-controller="Home" asp-action="GetToKnowJoel" class="btn btn-outline-primary btn-lg me-2">
+        Get to Know Joel
+    </a>
+    <a asp-controller="Home" asp-action="MovieList" class="btn btn-primary btn-lg me-2">
+        Browse Collection
+    </a>
+    <a asp-controller="Home" asp-action="AddMovie" class="btn btn-outline-primary btn-lg">
+        Add a New Movie!
+    </a>
 </div>

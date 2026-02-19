@@ -212,3 +212,4 @@
 /Users/jacobharrison/RiderProjects/Mission06_GetToKnowJoel/Mission06_GetToKnowJoel/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
 /Users/jacobharrison/RiderProjects/Mission06_GetToKnowJoel/Mission06_GetToKnowJoel/obj/Debug/net10.0/Mission06_GetToKnowJoel.csproj.AssemblyReference.cache
 /Users/jacobharrison/RiderProjects/Mission06_GetToKnowJoel/Mission06_GetToKnowJoel/obj/Debug/net10.0/Mission0.6420A55F.Up2Date
+/Users/jacobharrison/RiderProjects/Mission06_GetToKnowJoel/Mission06_GetToKnowJoel/obj/Debug/net10.0/Mission06_GetToKnowJoel.sourcelink.json

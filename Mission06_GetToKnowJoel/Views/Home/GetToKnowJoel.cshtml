@@ -1,27 +1,32 @@
 @{
-    Layout = null;
+    ViewData["Title"] = "Get to Know Joel";
 }
 
-<!DOCTYPE html>
-
-<html>
-<head>
-    <title>Get To Know Joel</title>
-</head>
-<body>
-<div>
-    <h1>Get to know the beloved Joel we all know and love. </h1>
-    <br/>
-    <a href="https://www.qwcomedy.com/">Sign up to watch Joel perform comedy!</a>
-    <br/>
-    <a href="https://baconsale.com/">
-        <img src="~/img/baconsale.jpg" height = "350"/>
-    </a>
-    <br/>
-    <a href="https://baconsale.com/">Check out his hit Podcast "BACONSALE!</a>
-    <br/>
-    <a asp-controller="Home" asp-action="Index">Back to home</a>
-    <br/>
+<div class="text-center py-3">
+    <h1 class="display-5 fw-bold">Get to Know Joel</h1>
+    <p class="lead text-muted">Learn more about the beloved Joel we all know and love</p>
 </div>
-</body>
-</html>
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <a href="https://baconsale.com/">
+                <img src="~/img/baconsale.jpg" class="card-img-top" alt="Baconsale Podcast"/>
+            </a>
+            <div class="card-body text-center">
+                <h5 class="card-title">Baconsale Podcast</h5>
+                <p class="card-text">Check out Joel's hit podcast where they discuss movies, pop culture, and more!</p>
+                <a href="https://baconsale.com/" class="btn btn-primary" target="_blank">Listen to Baconsale</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="text-center mt-4">
+    <a href="https://www.qwcomedy.com/" class="btn btn-outline-primary btn-lg me-2" target="_blank">
+        Watch Joel Perform Comedy
+    </a>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary btn-lg">
+        Back to Home
+    </a>
+</div>
